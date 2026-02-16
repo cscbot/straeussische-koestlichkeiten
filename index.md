@@ -9,7 +9,8 @@ Willkommen bei unserer Rezeptsammlung!
 
 ## Rezepte
 
-*Noch keine Rezepte vorhanden. Frag mich nach Vorschlägen!*
+### 🍩 Süße Leckereien
+- [Tiramisu Berliner](tiramisu-berliner.md) - Italienisch-deutscher Fusion-Traum
 
 ---
 
